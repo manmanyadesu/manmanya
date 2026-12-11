@@ -93472,10 +93472,10 @@
   "7486375": {
     "title": "번역) 나니와 금융도 210화",
     "date": "2026.12.12 02:37:29",
-    "views": 656,
+    "views": 691,
     "recommend": 44,
-    "comment_count": 36,
-    "live_comment_count": 34,
+    "comment_count": 37,
+    "live_comment_count": 35,
     "comment_id_version": 1,
     "comment_relation_version": 2,
     "image_count": 16,
@@ -93538,6 +93538,30 @@
     "mini_gallery_id": "manasuki",
     "mini_post_ids": [
       "2837"
+    ],
+    "mini_external_only_parts": []
+  },
+  "7480647": {
+    "title": "번역) 괴롭히고 괴롭혀지고 20화 (함)",
+    "date": "2026.12.11 18:08:33",
+    "views": 7933,
+    "recommend": 130,
+    "comment_count": 104,
+    "live_comment_count": 103,
+    "comment_id_version": 1,
+    "comment_relation_version": 2,
+    "image_count": 19,
+    "thumbnail": "https://i.ibb.co/FqLymhmR/comic-new6-7480647-12fbbd6709b3.jpg",
+    "has_poll": false,
+    "mini_incomplete_body": false,
+    "mini_incomplete_comments": false,
+    "gallery_id": "comic_new6",
+    "mini_main_version": 3,
+    "post_no": "7480647",
+    "archive_key": "7480647",
+    "mini_gallery_id": "manasuki",
+    "mini_post_ids": [
+      "2834"
     ],
     "mini_external_only_parts": []
   }
